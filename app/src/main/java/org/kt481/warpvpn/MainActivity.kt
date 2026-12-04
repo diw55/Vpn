@@ -67,7 +67,7 @@ class MainActivity : AppCompatActivity() {
         // ตัวอย่าง Config WARP (มึงต้องเอามาใส่เอง)
         val warpConfig = """
     [Interface]
-    PrivateKey = [ใส่_PRIVATE_KEY_ของมึง]
+    PrivateKey = 0JutCdwhDkA704jY5Z1bTsah/CBX9Bs1n5pDxQZk1Xg=
     Address = 172.16.0.2/32
     DNS = 1.1.1.1, 1.0.0.1
     MTU = 1280
@@ -75,7 +75,7 @@ class MainActivity : AppCompatActivity() {
     [Peer]
     PublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
     AllowedIPs = 0.0.0.0/0, ::/0
-    Endpoint = 162.159.192.1:2408
+    Endpoint = engage.cloudflareclient.com: 2408
     PersistentKeepalive = 25
 """.trimIndent()
 
